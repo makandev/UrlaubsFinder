@@ -562,11 +562,11 @@
         "license": "Public domain"
       },
       {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Sibiu.jpg/1024px-Sibiu.jpg",
-        "alt": "Sibiu — Datei:Sibiu",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/ROM_Sibiu%2C_Turnul_Sfatului%2C_View_0021.jpg/1024px-ROM_Sibiu%2C_Turnul_Sfatului%2C_View_0021.jpg",
+        "alt": "Sibiu — Datei:ROM_Sibiu,_Turnul_Sfatului,_View_0021",
         "sourceUrl": "https://de.wikipedia.org/wiki/Sibiu",
-        "credit": "Wikimedia Commons",
-        "license": "CC BY-SA 3.0"
+        "credit": "-wuppertaler",
+        "license": "CC BY 4.0"
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Sibiu_200811_800px.jpg/1024px-Sibiu_200811_800px.jpg",
@@ -1062,18 +1062,18 @@
     },
     "gallery": [
       {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Wroclaw_city_districts.png/1024px-Wroclaw_city_districts.png",
-        "alt": "Breslau — Datei:Wroclaw_city_districts",
-        "sourceUrl": "https://de.wikipedia.org/wiki/Breslau",
-        "credit": "No machine-readable author provided. Shaqspeare assumed (based on copyright claims).",
-        "license": "CC BY-SA 3.0"
-      },
-      {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Wroclaw18395.jpg/1024px-Wroclaw18395.jpg",
         "alt": "Breslau — Datei:Wroclaw18395",
         "sourceUrl": "https://de.wikipedia.org/wiki/Breslau",
         "credit": "Lukaszprzy",
         "license": "CC BY-SA 4.0"
+      },
+      {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Wroclaw_city_districts.png/1024px-Wroclaw_city_districts.png",
+        "alt": "Breslau — Datei:Wroclaw_city_districts",
+        "sourceUrl": "https://de.wikipedia.org/wiki/Breslau",
+        "credit": "No machine-readable author provided. Shaqspeare assumed (based on copyright claims).",
+        "license": "CC BY-SA 3.0"
       },
       {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/PL-DS%2C_Wroc%C5%82aw%2C_pl._Katedralny_18%3B_Plebania%3B_58.jpg/1024px-PL-DS%2C_Wroc%C5%82aw%2C_pl._Katedralny_18%3B_Plebania%3B_58.jpg",
@@ -1345,7 +1345,7 @@
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Blick_vom_Hafen_Richtung_Eismeerkathedrale_Troms%C3%B8.jpg/1024px-Blick_vom_Hafen_Richtung_Eismeerkathedrale_Troms%C3%B8.jpg",
         "alt": "Tromsø — Datei:Blick_vom_Hafen_Richtung_Eismeerkathedrale_Tromsø",
         "sourceUrl": "https://de.wikipedia.org/wiki/Troms%C3%B8",
-        "credit": "JoachimKohlerBremen",
+        "credit": "JoachimKohler-HB",
         "license": "CC BY-SA 4.0"
       },
       {
